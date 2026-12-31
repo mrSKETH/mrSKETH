@@ -1,45 +1,31 @@
-<div align="center">
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:09090f,50:4c1d95,100:8b5cf6&text=SKETH&fontColor=ffffff&fontSize=80&fontAlignY=45&desc=Developer%20%7C%20Creator%20%7C%20Dreamer&descSize=16&descAlignY=65&animation=fadeIn" width="100%" /><br/>""Typing SVG" (https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Building+things+that+matter.;Turning+ideas+into+real+projects.;Code.+Create.+Repeat.)" (https://git.io/typing-svg)
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:09090f,50:4c1d95,100:8b5cf6&text=SKETH&fontColor=ffffff&fontSize=80&fontAlignY=45&desc=Developer%20%7C%20Creator%20%7C%20Dreamer&descSize=16&descAlignY=65&animation=fadeIn" width="100%" />
-
-<br/>
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Building+things+that+matter.;Turning+ideas+into+real+projects.;Code.+Create.+Repeat.)](https://git.io/typing-svg)
-
-<br/>
-
-<a href="https://github.com/mrSKETH">
-  <img src="https://img.shields.io/badge/GitHub-mrSKETH-18181b?style=for-the-badge&logo=github&logoColor=white" />
+<br/><a href="https://github.com/mrSKETH">
+<img src="https://img.shields.io/badge/GitHub-mrSKETH-18181b?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 <a href="https://fmb-oi.ru">
-  <img src="https://img.shields.io/badge/Project-FMB-18181b?style=for-the-badge&logo=googlechrome&logoColor=A78BFA" />
+<img src="https://img.shields.io/badge/MAIN_PROJECT-FMB-18181b?style=for-the-badge&logo=googlechrome&logoColor=A78BFA" />
 </a>
 <a href="https://ksktop.ru">
-  <img src="https://img.shields.io/badge/Project-ksktop-18181b?style=for-the-badge&logo=firefoxbrowser&logoColor=A78BFA" />
-</a>
+<img src="https://img.shields.io/badge/Project-CollegeHelper-18181b?style=for-the-badge&logo=firefoxbrowser&logoColor=A78BFA" />
+</a><br/><br/>
 
-<br/><br/>
+<img src="https://komarev.com/ghpvc/?username=mrSKETH&style=flat-square&color=8b5cf6&label=PROFILE+VIEWS" /></div>---
 
-<img src="https://komarev.com/ghpvc/?username=mrSKETH&style=flat-square&color=8b5cf6&label=PROFILE+VIEWS" />
+"01" — About me
 
-</div>
-
----
-
-## `01` — About me
-
-```yaml
 name: SKETH
 role: Developer & Creator
+
 focus:
   - Desktop applications
   - Web development
-  - Personal projects
   - UI / UX design
+  - Independent projects
+  - Creative development
 
-
+main_project: FMB
 philosophy: "I L S."
-```
 
 I'm a developer who enjoys turning ideas into real products.
 
@@ -49,69 +35,69 @@ I don't just write code. I like creating things people can actually use.
 
 ---
 
-## `02` — Featured projects
+"02" — Main project
 
-<div align="center">
+<div align="center"><img src="https://img.shields.io/badge/01-MAIN_PROJECT-8b5cf6?style=for-the-badge&labelColor=09090f" />FMB — Social Network
 
+Your space. Your people. Your community.
 
-</div>
+FMB is my main independent development project — a social platform designed to bring communication, content and communities together.
 
-| Project | Description |
-|:--|:--|
-| 🎬 [KinoTeatr](https://github.com/mrSKETH/KinoTeatr) | Minimalist desktop cinema for Windows |
-| 🌐 [FMB-OI](https://fmb-oi.ru) | Social network with posts, chats and communities |
-| 📚 [CollegeHelper](https://ksktop.ru) | College schedule and student tools |
-| 🎮 [Graddiata](https://github.com/mrSKETH/Graddiata) | Pixel-style game |
-| 📖 [vn_engine](https://github.com/mrSKETH/vn_engine) | Visual novel engine |
-| ❤️ [I-L-S](https://github.com/mrSKETH/I-L-S) | Personal experimental project |
+<br/><a href="https://fmb-oi.ru">
+<img src="https://img.shields.io/badge/EXPLORE_FMB-8b5cf6?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a><a href="https://fmb-oi.ru">
+<img src="https://img.shields.io/badge/fmb--oi.ru-18181b?style=for-the-badge&logo=firefoxbrowser&logoColor=A78BFA" />
+</a></div>Features
+
+Feature| Description
+📰 Feed| Posts, recommendations, subscriptions and videos
+💬 Messenger| Private conversations and chats
+👥 Communities| Spaces for people with shared interests
+👤 Profiles| Personal profiles, avatars and unique IDs
+📁 Files| File sharing and private publications
+🏆 Activity| Points, likes, comments and user activity
+🎨 Customization| Skins and profile customization
+⛏️ Minecraft| Dedicated Minecraft section
+
+<div align="center">One platform. Multiple ways to connect.
+
+</div>---
+
+"03" — Other projects
+
+Besides FMB, I work on different applications, websites and experiments.
+
+Project| Description
+🎬 "KinoTeatr" (https://github.com/mrSKETH/KinoTeatr)| Minimalist desktop cinema for Windows
+📚 "CollegeHelper" (https://ksktop.ru)| College schedule and student tools
+🎮 "Graddiata" (https://github.com/mrSKETH/Graddiata)| Pixel-style game
+📖 "vn_engine" (https://github.com/mrSKETH/vn_engine)| Visual novel engine
+❤️ "I-L-S" (https://github.com/mrSKETH/I-L-S)| Personal experimental project
 
 ---
 
-## `03` — Tech & tools
+"04" — Tech & tools
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,nodejs,electron,python,git,github,vscode,windows&theme=dark" />
-
-<br/><br/>
+<div align="center"><img src="https://skillicons.dev/icons?i=html,css,js,nodejs,electron,python,git,github,vscode,windows&theme=dark" /><br/><br/>
 
 <sub>Exploring new technologies and improving my development workflow.</sub>
 
-</div>
+</div>---
 
----
+"05" — GitHub statistics
 
-## `04` — GitHub statistics
+<div align="center"><img width="70%" src="https://streak-stats.demolab.com?user=mrSKETH&theme=transparent&hide_border=true&ring=8b5cf6&fire=a78bfa&currStreakLabel=a78bfa&sideLabels=c4c4d4&dates=888899" /></div>---
 
-<div align="center">
+"06" — Contribution activity
 
+<div align="center"><img src="https://raw.githubusercontent.com/mrSKETH/mrSKETH/output/github-contribution-grid-snake-dark.svg" width="100%" /></div>---
 
-<br/>
+<div align="center">Thanks for stopping by.
 
-<img width="70%" src="https://streak-stats.demolab.com?user=mrSKETH&theme=transparent&hide_border=true&ring=8b5cf6&fire=a78bfa&currStreakLabel=a78bfa&sideLabels=c4c4d4&dates=888899" />
+Building something new, one commit at a time.
 
-</div>
+<br/><a href="https://fmb-oi.ru">
+<img src="https://img.shields.io/badge/Check_out_my_main_project-FMB-8b5cf6?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a><br/><br/>
 
----
-
-## `05` — Contribution activity
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/mrSKETH/mrSKETH/output/github-contribution-grid-snake-dark.svg" width="100%" />
-
-</div>
-
----
-
-<div align="center">
-
-### Thanks for stopping by.
-
-*Building something new, one commit at a time.*
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8b5cf6,50:4c1d95,100:09090f&height=100&section=footer" width="100%" />
-
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8b5cf6,50:4c1d95,100:09090f&height=100&section=footer" width="100%" /></div>
