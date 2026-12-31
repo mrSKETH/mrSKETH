@@ -53,12 +53,6 @@ I don't just write code. I like creating things people can actually use.
 
 <div align="center">
 
-<a href="https://github.com/mrSKETH/KinoTeatr">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=mrSKETH&repo=KinoTeatr&theme=transparent&hide_border=true&title_color=a78bfa&text_color=c4c4d4&icon_color=8b5cf6" />
-</a>
-<a href="https://github.com/mrSKETH/vn_engine">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=mrSKETH&repo=vn_engine&theme=transparent&hide_border=true&title_color=a78bfa&text_color=c4c4d4&icon_color=8b5cf6" />
-</a>
 
 </div>
 
@@ -91,9 +85,6 @@ I don't just write code. I like creating things people can actually use.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mrSKETH&show_icons=true&theme=transparent&hide_border=true&title_color=a78bfa&icon_color=8b5cf6&text_color=c4c4d4&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrSKETH&layout=compact&theme=transparent&hide_border=true&title_color=a78bfa&text_color=c4c4d4" />
 
 <br/>
 
