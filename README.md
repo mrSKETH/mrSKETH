@@ -11,10 +11,10 @@
 <a href="https://github.com/mrSKETH">
   <img src="https://img.shields.io/badge/GitHub-mrSKETH-18181b?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-<a href="https://ksktop.ru">
+<a href="https://fmb-oi.ru">
   <img src="https://img.shields.io/badge/Website-ksktop.ru-18181b?style=for-the-badge&logo=googlechrome&logoColor=A78BFA" />
 </a>
-<a href="https://fmb-oi.ru">
+<a href="https://ksktop.ru">
   <img src="https://img.shields.io/badge/Project-FMB-18181b?style=for-the-badge&logo=firefoxbrowser&logoColor=A78BFA" />
 </a>
 
