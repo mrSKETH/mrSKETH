@@ -66,7 +66,11 @@
 ### 🚀 Проекты
 
 - 🎬 **[KinoTeatr](https://github.com/mrSKETH/KinoTeatr)** — десктопное приложение для просмотра кино
-- 🧩 **[I-L-S](https://github.com/mrSKETH/I-L-S)** — pet-проект
+- 🥅 **[FMB-OI](https://fmb-oi.ru)** - Небольшая соц-сеть
+- 📚 **[ksktop](https://ksktop.ru)**- Сайт с расписанием
+- 🎮 **[Graddiata](https://github.com/mrSKETH/Graddiata)**- Пикселизированная игра
+- 🦾 **[vn_engine](https://github.com/mrSKETH/vn_engine)** - Движок для визуальной новеллы
+- ❤️ **[I-L-S](https://github.com/mrSKETH/I-L-S)** — pet-проект
 
 ---
 
