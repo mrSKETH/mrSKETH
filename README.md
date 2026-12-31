@@ -1,32 +1,25 @@
-<!-- HERO: Кинематографичная карточка с неоновым свечением -->
-![Hero](https://coolreadme.xyz/api/cinematic?user=mrSKETH&status=SHIPPING+CODE&focus=Desktop+Apps+%26+Game+Dev&accent=%23A78BFA)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=mrSKETH&fontSize=42&fontAlignY=32&animation=twinkling)
 
-<!-- Анимация печати -->
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=800&color=36BCF7&center=true&vCenter=true&width=500&lines=Python+Developer;KinoTeatr+Author;GameDev+Enthusiast;Building+cool+shit)](https://git.io/typing-svg)
 
----
+### 👋 Привет, я SKETH
 
-<!-- HACKER CARD: Матричный дождь + глитч-текст -->
-![Hacker](https://coolreadme.xyz/api/hacker?user=mrSKETH&status=COMPILING+CHAOS&accent=%2300FF88)
-
----
-
-### 🧬 Мой стек (Tech DNA)
-
-![Tech DNA](https://coolreadme.xyz/api/tech-dna?stack=Python,HTML,CSS,Git,Windows&label=SKETH%27S+ARSENAL&theme=dark)
-
-<!-- Skill Icons — быстрый ряд иконок -->
-[![My Skills](https://skillicons.dev/icons?i=py,html,css,git,github,windows&theme=dark)](https://skillicons.dev)
+Разрабатываю десктопные приложения и pet-проекты.  
+Сейчас в работе — **KinoTeatr** (минималистичный кинотеатр для Windows).
 
 ---
 
-### 🐾 Streak как животное (живая карточка)
+### 🛠 Стек
 
-![Fox Streak](https://coolreadme.xyz/api/fox-card?user=mrSKETH)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ---
 
-### 📊 Статистика (актуальные сервисы 2026)
+### 📊 Статистика
 
 ![Stats](https://github-stats-extended.vercel.app/api?username=mrSKETH&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=36BCF7)
 ![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=mrSKETH&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7)
@@ -34,23 +27,19 @@
 
 ---
 
-### 🏆 Трофеи
-
+<!-- 🏆 Трофеи (закомментировано, пока сервис нестабилен)
 [![Trophies](https://github-profile-trophy.vercel.app/?username=mrSKETH&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10)](https://github.com/ryo-ma/github-profile-trophy)
-
----
+-->
 
 ### 🐍 Змейка пожирает мои контрибуции
 
-<!-- Появится после запуска workflow snake.yml (см. инструкцию ниже) -->
 ![Snake](https://raw.githubusercontent.com/mrSKETH/mrSKETH/output/github-contribution-grid-snake-dark.svg)
 
 ---
 
 ### 🏙️ 3D-график контрибуций
 
-<!-- Появится после запуска workflow 3d-contrib.yml -->
-![3D Contrib](https://raw.githubusercontent.com/mrSKETH/mrSKETH/output/profile-3d-contrib/profile-night-rainbow.svg)
+![3D Contrib](https://raw.githubusercontent.com/mrSKETH/mrSKETH/output/profile-night-rainbow.svg)
 
 ---
 
