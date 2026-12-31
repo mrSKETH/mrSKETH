@@ -25,6 +25,8 @@
 ![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=mrSKETH&layout=compact&theme=tokyonight&hide_border=true)
 ![GitHub Streak](https://streak-stats.demolab.com?user=mrSKETH&theme=tokyonight&hide_border=true)
 
+
+![Snake animation](https://raw.githubusercontent.com/mrSKETH/mrSKETH/output/github-snake.svg)
 ---
 
 ### 🚀 Проекты
