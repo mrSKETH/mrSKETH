@@ -1,84 +1,128 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=mrSKETH&fontSize=50&fontAlignY=35&animation=twinkling&desc=Python%20Developer%20%7C%20Desktop%20Apps%20%7C%20GameDev&descAlignY=58&descSize=18)
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:09090f,50:4c1d95,100:8b5cf6&text=SKETH&fontColor=ffffff&fontSize=80&fontAlignY=45&desc=Developer%20%7C%20Creator%20%7C%20Dreamer&descSize=16&descAlignY=65&animation=fadeIn" width="100%" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Python+Developer;KinoTeatr+Author;GameDev+Enthusiast;Building+cool+shit)](https://git.io/typing-svg)
+<br/>
 
-</div>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Building+things+that+matter.;Turning+ideas+into+real+projects.;Code.+Create.+Repeat.)](https://git.io/typing-svg)
 
----
+<br/>
 
-### 👋 Обо мне
+<a href="https://github.com/mrSKETH">
+  <img src="https://img.shields.io/badge/GitHub-mrSKETH-18181b?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://ksktop.ru">
+  <img src="https://img.shields.io/badge/Website-ksktop.ru-18181b?style=for-the-badge&logo=googlechrome&logoColor=A78BFA" />
+</a>
+<a href="https://fmb-oi.ru">
+  <img src="https://img.shields.io/badge/Project-FMB-18181b?style=for-the-badge&logo=firefoxbrowser&logoColor=A78BFA" />
+</a>
 
-Разрабатываю десктопные приложения и pet-проекты под Windows.  
-Сейчас в работе — **KinoTeatr** (минималистичный кинотеатр для Windows).
+<br/><br/>
 
----
-
-### 🛠 Стек
-
-<div align="center">
-
-[![My Skills](https://skillicons.dev/icons?i=py,html,css,js,git,github,windows,vscode&theme=dark)](https://skillicons.dev)
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+<img src="https://komarev.com/ghpvc/?username=mrSKETH&style=flat-square&color=8b5cf6&label=PROFILE+VIEWS" />
 
 </div>
 
 ---
 
-### 📊 Статистика
+## `01` — About me
+
+```yaml
+name: SKETH
+role: Developer & Creator
+focus:
+  - Desktop applications
+  - Web development
+  - Personal projects
+  - UI / UX design
+
+currently_building:
+  - KinoTeatr
+
+philosophy: "Ideas are worth building."
+```
+
+I'm a developer who enjoys turning ideas into real products.
+
+I build desktop applications, websites and experimental projects — focusing on functionality, clean interfaces and the little details that make software feel good.
+
+I don't just write code. I like creating things people can actually use.
+
+---
+
+## `02` — Featured projects
 
 <div align="center">
 
-![GitHub Stats](https://github-stats-extended.vercel.app/api?username=mrSKETH&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=36BCF7&text_color=C9D1D9)
-![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=mrSKETH&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&text_color=C9D1D9)
+<a href="https://github.com/mrSKETH/KinoTeatr">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=mrSKETH&repo=KinoTeatr&theme=transparent&hide_border=true&title_color=a78bfa&text_color=c4c4d4&icon_color=8b5cf6" />
+</a>
+<a href="https://github.com/mrSKETH/vn_engine">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=mrSKETH&repo=vn_engine&theme=transparent&hide_border=true&title_color=a78bfa&text_color=c4c4d4&icon_color=8b5cf6" />
+</a>
 
-![GitHub Streak](https://streak-stats.demolab.com?user=mrSKETH&theme=tokyonight&hide_border=true&background=0D1117&stroke=36BCF7&ring=36BCF7&fire=FF6AC1&currStreakLabel=36BCF7&sideLabels=36BCF7&dates=C9D1D9)
+</div>
+
+| Project | Description |
+|:--|:--|
+| 🎬 [KinoTeatr](https://github.com/mrSKETH/KinoTeatr) | Minimalist desktop cinema for Windows |
+| 🌐 [FMB-OI](https://fmb-oi.ru) | Social network with posts, chats and communities |
+| 📚 [CollegeHelper](https://ksktop.ru) | College schedule and student tools |
+| 🎮 [Graddiata](https://github.com/mrSKETH/Graddiata) | Pixel-style game |
+| 📖 [vn_engine](https://github.com/mrSKETH/vn_engine) | Visual novel engine |
+| ❤️ [I-L-S](https://github.com/mrSKETH/I-L-S) | Personal experimental project |
+
+---
+
+## `03` — Tech & tools
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,nodejs,electron,python,git,github,vscode,windows&theme=dark" />
+
+<br/><br/>
+
+<sub>Exploring new technologies and improving my development workflow.</sub>
 
 </div>
 
 ---
 
-### 🐍 Змейка пожирает мои контрибуции
+## `04` — GitHub statistics
 
 <div align="center">
 
-![Snake animation](https://raw.githubusercontent.com/mrSKETH/mrSKETH/output/github-contribution-grid-snake-dark.svg)
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mrSKETH&show_icons=true&theme=transparent&hide_border=true&title_color=a78bfa&icon_color=8b5cf6&text_color=c4c4d4&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrSKETH&layout=compact&theme=transparent&hide_border=true&title_color=a78bfa&text_color=c4c4d4" />
+
+<br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=mrSKETH&theme=transparent&hide_border=true&ring=8b5cf6&fire=a78bfa&currStreakLabel=a78bfa&sideLabels=c4c4d4&dates=888899" />
 
 </div>
 
 ---
 
-### 🏙️ 3D-график контрибуций
+## `05` — Contribution activity
 
 <div align="center">
 
-![3D Contrib](https://raw.githubusercontent.com/mrSKETH/mrSKETH/output/profile-night-rainbow.svg)
+<img src="https://raw.githubusercontent.com/mrSKETH/mrSKETH/output/github-contribution-grid-snake-dark.svg" width="100%" />
 
 </div>
 
 ---
 
-### 🚀 Проекты
-
-- 🎬 **[KinoTeatr](https://github.com/mrSKETH/KinoTeatr)** — десктопное приложение для просмотра кино
-- 🥅 **[FMB-OI](https://fmb-oi.ru)** - Небольшая соц-сеть
-- 📚 **[ksktop](https://ksktop.ru)**- Сайт с расписанием
-- 🎮 **[Graddiata](https://github.com/mrSKETH/Graddiata)**- Пикселизированная игра
-- 🦾 **[vn_engine](https://github.com/mrSKETH/vn_engine)** - Движок для визуальной новеллы
-- ❤️ **[I-L-S](https://github.com/mrSKETH/I-L-S)** — pet-проект
-
----
-
-### 📡 Контакты
-
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-mrSKETH-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mrSKETH)
-[![Profile Views](https://komarev.com/ghpvc/?username=mrSKETH&style=for-the-badge&color=36BCF7&label=PROFILE+VIEWS)](https://github.com/mrSKETH)
+### Thanks for stopping by.
+
+*Building something new, one commit at a time.*
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8b5cf6,50:4c1d95,100:09090f&height=100&section=footer" width="100%" />
 
 </div>
