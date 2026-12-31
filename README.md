@@ -37,10 +37,8 @@ focus:
   - Personal projects
   - UI / UX design
 
-currently_building:
-  - KinoTeatr
 
-philosophy: "Ideas are worth building."
+philosophy: "I L S."
 ```
 
 I'm a developer who enjoys turning ideas into real products.
